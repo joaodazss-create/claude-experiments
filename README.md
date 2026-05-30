@@ -2,7 +2,7 @@
 
 This repository contains notes and experiments using Claude Code.
 
-## Geting Started
+## Getting Started
 
 1. Install Claude Code
 2. Open a project folder
@@ -11,7 +11,7 @@ This repository contains notes and experiments using Claude Code.
 ## Features
 
 - Code generation
-- Bug fixs
+- Bug fixes
 - Code review
 - Refactoring
 
